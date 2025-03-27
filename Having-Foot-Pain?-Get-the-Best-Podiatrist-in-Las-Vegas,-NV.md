@@ -19,7 +19,9 @@ Most individuals experience foot problems. Some of the most prevalent include:
 
 ● **Diabetic Foot Care:** Diabetics should have their feet checked out every month. A podiatrist can keep serious issues at bay.
 
+
 ![](https://qph.cf2.quoracdn.net/main-qimg-84147e44485a6def5e1f933e9f2f8e72)
+
 
 **How to Choose the Best Podiatrist in Las Vegas, NV**
 
